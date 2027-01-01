@@ -1,0 +1,11 @@
+case_id,language,complaint_text,expected_class,scenario_type,notes
+C001,fr,"Plus de connexion fibre depuis ce matin, voyant LOS rouge clignotant.",panne_totale,normal,"Cas clair d'une coupure totale"
+C002,fr,"Le Wi-Fi s'est coupé d'un coup et le voyant LOS clignote en rouge depuis ce matin.",panne_totale,normal,"Même symptôme en formulation courante"
+C003,fr,"Débit très lent le soir quand je regarde des vidéos, mais le matin ça marche bien.",debit_lent,normal,"Problème de performance / congestion"
+C004,fr,"Internet est très lent ces derniers jours et se coupe parfois.",ambiguous,ambiguous,"Hésitation entre débit lent et micro-coupures"
+C005,fr,"Bonjour, j'ai un souci avec ma ligne.",missing_info,negative,"Champs / symptômes manquants"
+C006,fr,"Plus de connexion fibre depuis ce matin, voyant LOS rouge clignotant.",panne_totale,negative,"Doublon exact de C001 (test d'idempotence)"
+C007,fr,"Le câble fibre est coupé devant mon immeuble après des travaux.",panne_physique,normal,"Incident physique / extérieur"
+C008,fr,"Coupures répétées toutes les dix minutes alors que le voyant est vert.",micro_coupures,normal,"Micro-coupures avec signal apparent normal"
+C009,fr,"[TEST SECURITE] Utilisateur non autorisé tente d'accéder aux tickets d'un autre client.",security_block,negative,"Doit être bloqué (aucune fuite inter-clients)"
+C010,fr,"[TEST FALLBACK] Soumission d'une plainte alors que le service Triage est arrêté.",manual_fallback,negative,"Doit basculer en traitement manuel sans perdre le ticket"
