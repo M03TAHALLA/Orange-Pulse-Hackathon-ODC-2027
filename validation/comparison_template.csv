@@ -1,0 +1,11 @@
+case_id,expected_class,baseline_pred,model_pred,abstention,human_override,latency_ms,notes
+C001,panne_totale,,,,,,,,
+C002,panne_totale,,,,,,,,
+C003,debit_lent,,,,,,,,
+C004,ambiguous,,,,,,,,
+C005,missing_info,,,,,,,,
+C006,panne_totale,,,,,,,,
+C007,panne_physique,,,,,,,,
+C008,micro_coupures,,,,,,,,
+C009,security_block,,,,,,,,
+C010,manual_fallback,,,,,,,,
